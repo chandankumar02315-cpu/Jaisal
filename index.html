@@ -80,12 +80,11 @@ button:disabled {
 <label>Member Name</label>
 <input id="memberName" required>
 
-<label>Father/Husband Name</label>
-<input id="fatherhusband" required>
+<label>Parent Name</label>
+<input id="ParentName" required>
 
 <label>Relation</label>
 <input id="relation" required>
-
 <label>Village</label>
 <input id="village" required>
 
@@ -307,7 +306,7 @@ function loadRecords() {
 
      details.textContent =
        "Name: " + data.name +
-       " | Father/Husband: " + data.fatherhusband +
+       " | Parent Name: " + data.parent +
        " | Relation: " + data.relation +
        " | Village: " + data.village +
        " | Post: " + data.post +
@@ -374,7 +373,7 @@ form.addEventListener("submit", async (event) => {
 
      name: document.getElementById("memberName").value.trim(),
 
-     fatherhusband: document.getElementById("fatherhusband").value.trim(),
+     parent: document.getElementById("ParentName").value.trim(),
 
      relation: document.getElementById("relation").value.trim(),
 
